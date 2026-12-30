@@ -285,24 +285,6 @@ My current goals are to:
 
 ---
 
-# 🌐 Coding Profiles
-
-<p align="center">
-
-<a href="https://leetcode.com/u/kl2400032261/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://www.codechef.com/users/kl2400032261">
-<img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-
-<a href="https://www.hackerrank.com/profile/kl2400032261">
-<img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
-</p>
-
 ---
 
 # 📫 Connect With Me
