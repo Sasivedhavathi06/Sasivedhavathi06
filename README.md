@@ -6,7 +6,7 @@
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
 - 🎓 Currently pursuing B.Tech in Computer Science Engineering
 - 💡 Interested in Software Development and Problem Solving
