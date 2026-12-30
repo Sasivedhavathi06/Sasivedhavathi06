@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Sasi Vedhavathi Mannem</h1>
+<h1 align="center">Hi , 👋 I'm Sasi Vedhavathi Mannem</h1>
 
 <h3 align="center">
 Aspiring Software Engineer | Java Backend Developer | Spring Boot | React
@@ -24,15 +24,15 @@ Passionate about building scalable software applications, solving real-world pro
 
 ---
 
-# 👩‍💻 About Me
+# 💼 About Me
 
-🎓 I'm currently pursuing a **B.Tech in Computer Science and Engineering** at **KL University**.
+ I'm currently pursuing a **B.Tech in Computer Science and Engineering** at **KL University**.
 
-💻 I enjoy building scalable **full-stack web applications**, with a strong interest in **Backend Development** using **Java**, **Spring Boot**, and **REST APIs**.
+ I enjoy building scalable **full-stack web applications**, with a strong interest in **Backend Development** using **Java**, **Spring Boot**, and **REST APIs**.
 
-🚀 I enjoy solving real-world problems by designing practical software solutions and continuously improving my development skills.
+ I enjoy solving real-world problems by designing practical software solutions and continuously improving my development skills.
 
-🌱 I'm currently expanding my knowledge in:
+ I'm currently expanding my knowledge in:
 
 - Data Structures & Algorithms
 - Spring Boot
@@ -41,15 +41,15 @@ Passionate about building scalable software applications, solving real-world pro
 - Cloud Fundamentals
 - System Design
 
-☁️ I'm AWS Cloud Practitioner and Microsoft Azure AZ-900 certified, and I enjoy learning modern software engineering practices.
+ I'm AWS Cloud Practitioner and Microsoft Azure AZ-900 certified, and I enjoy learning modern software engineering practices.
 
-🎯 My goal is to build production-ready software, strengthen my backend development skills, and begin my career as a Software Engineer.
+ My goal is to build production-ready software, strengthen my backend development skills, and begin my career as a Software Engineer.
 
 ---
 
-# 🚀 Tech Stack
+# 🛠️ Tech Stack
 
-## 💻 Languages
+##  Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -59,7 +59,7 @@ Passionate about building scalable software applications, solving real-world pro
 
 ---
 
-## 🎨 Frontend
+##  Frontend
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -67,7 +67,7 @@ Passionate about building scalable software applications, solving real-world pro
 
 ---
 
-## ⚙️ Backend
+##  Backend
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring MVC](https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge)
@@ -76,20 +76,20 @@ Passionate about building scalable software applications, solving real-world pro
 
 ---
 
-## 🗄️ Database
+##  Database
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ---
 
-## ☁️ Cloud
+##  Cloud
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
 ---
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -97,11 +97,11 @@ Passionate about building scalable software applications, solving real-world pro
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Spring Tool Suite](https://img.shields.io/badge/Spring_Tool_Suite-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 
-## 🎯 Career Guidance & Counselling Platform
+##  Career Guidance & Counselling Platform
 
 A full-stack career guidance platform designed to help students explore career opportunities, access learning resources, and receive personalized guidance through an intuitive web application. The platform provides a seamless experience with secure backend services and a responsive frontend interface.
 
-### ✨ Key Features
+###  Key Features
 
 - Student registration and authentication
 - Career guidance and counselling resources
@@ -117,7 +117,7 @@ A full-stack career guidance platform designed to help students explore career o
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-#### 🔗 Repository
+####  Repository
 
 **Frontend**
 - https://github.com/Sasivedhavathi06/careerconnect
@@ -127,11 +127,11 @@ A full-stack career guidance platform designed to help students explore career o
 
 ---
 
-## 🚗 Smart Parking Management System
+##  Smart Parking Management System
 
 A web-based smart parking solution developed to improve parking management by enabling users to view parking availability and helping administrators efficiently manage parking slots using a modern backend architecture.
 
-### ✨ Key Features
+###  Key Features
 
 - Parking slot management
 - Real-time parking availability
@@ -143,7 +143,7 @@ A web-based smart parking solution developed to improve parking management by en
 - Eureka Service Discovery
 - JWT Authentication
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -151,17 +151,17 @@ A web-based smart parking solution developed to improve parking management by en
 ![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-#### 🔗 Repository
+####  Repository
 
 https://github.com/Sasivedhavathi06/Smart-Parking-Management
 
 ---
 
-## 💼 Job Application Tracker
+##  Job Application Tracker
 
 A full-stack web application that enables users to manage job applications, monitor interview schedules, track deadlines, and organize application progress through a centralized dashboard.
 
-### ✨ Key Features
+###  Key Features
 
 - User Authentication
 - CRUD Operations
@@ -172,20 +172,20 @@ A full-stack web application that enables users to manage job applications, moni
 - Responsive User Interface
 - MySQL Database Integration
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-#### 🔗 Repository
+####  Repository
 
 https://github.com/Sasivedhavathi06/Jobapplication
 
 ---
 
-# 💻 Data Structures & Algorithms
+#  Data Structures & Algorithms
 
 I actively practice Data Structures & Algorithms to strengthen my problem-solving skills and improve my understanding of efficient software design.
 
@@ -208,7 +208,7 @@ I actively practice Data Structures & Algorithms to strengthen my problem-solvin
 
 ---
 
-# 🌐 Coding Profiles
+#  Coding Profiles
 
 <p align="center">
 
@@ -228,7 +228,7 @@ I actively practice Data Structures & Algorithms to strengthen my problem-solvin
 
 ---
 
-# 📊 GitHub Statistics
+# 📈 GitHub Statistics
 
 <p align="center">
 
@@ -246,17 +246,17 @@ I actively practice Data Structures & Algorithms to strengthen my problem-solvin
 
 ---
 
-# 🏆 Certifications
+# 🎖️ Certifications
 
-- ☁️ **AWS Certified Cloud Practitioner**
-- ☁️ **Microsoft Certified: Azure Fundamentals (AZ-900)**
-- 🐧 **Linux Essentials** – Cisco Networking Academy
-- ☕ **Java Programming** – Coursera
-- 🌱 **Spring Boot** – Coursera
+-  **AWS Certified Cloud Practitioner**
+-  **Microsoft Certified: Azure Fundamentals (AZ-900)**
+-  **Linux Essentials** – Cisco Networking Academy
+-  **Java Programming** – Coursera
+-  **Spring Boot** – Coursera
 
 ---
 
-# 📖 Currently Learning
+# 📚 Currently Learning
 
 I'm continuously improving my software engineering skills by learning and practicing:
 
@@ -271,7 +271,7 @@ I'm continuously improving my software engineering skills by learning and practi
 
 ---
 
-# 🎯 Career Goals
+# 🚀 Career Goals
 
 My current goals are to:
 
@@ -288,7 +288,7 @@ My current goals are to:
 
 ---
 
-# 📫 Connect With Me
+# 📬 Connect With Me
 
 <p align="center">
 
