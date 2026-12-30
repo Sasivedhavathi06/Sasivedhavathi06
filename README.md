@@ -317,4 +317,3 @@ I'm always open to learning, collaborating on interesting projects, and connecti
 
 ---
 
-## 📌 Featured Projects
