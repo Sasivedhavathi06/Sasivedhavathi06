@@ -88,6 +88,21 @@ Passionate about building scalable software applications, solving real-world pro
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
 ---
+# 📊 GitHub Statistics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sasivedhavathi06&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sasivedhavathi06&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=Sasivedhavathi06&theme=tokyonight&hide_border=true"/>
+
+</p>
 
 ##  Tools & Technologies
 
@@ -228,21 +243,6 @@ I actively practice Data Structures & Algorithms to strengthen my problem-solvin
 
 ---
 
-# 📈 GitHub Statistics
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Sasivedhavathi06&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sasivedhavathi06&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=Sasivedhavathi06&theme=tokyonight&hide_border=true"/>
-
-</p>
 
 ---
 
